@@ -1,0 +1,19 @@
+devices:
+  - name: audio_adc
+    chip: es8388
+    type: audio_codec
+    version: default
+    config:
+      adc_enabled: true
+      dac_enabled: false
+      adc_max_channel: 2
+      adc_channel_mask: "11"
+      adc_channel_labels: ["FL", "FR"]
+      mclk_enabled: true
+      aec: false
+    peripherals:
+      - name: i2s_audio_in
+      - name: i2c_master
+        # esp_codec_dev uses the shifted address, 0x10 << 1.
+        address: 0x20
+        frequency: 100000

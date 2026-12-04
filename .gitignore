@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.wav
+*.log
+/firmware/build/
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+/firmware/managed_components/
+/firmware/components/gen_bmgr_codes/

@@ -1,0 +1,5 @@
+board: mpython_v3
+chip: esp32s3
+version: 1.0.0
+description: mPython V3 ESP32-S3 voice mouse
+manufacturer: Labplus

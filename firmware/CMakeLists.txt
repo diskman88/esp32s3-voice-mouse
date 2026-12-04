@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+set(IDF_TARGET esp32s3)
+set(board_defaults "components/gen_bmgr_codes/board_manager.defaults")
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/${board_defaults}")
+    set(SDKCONFIG_DEFAULTS "sdkconfig.defaults;${board_defaults}")
+endif()
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(voice_mouse)

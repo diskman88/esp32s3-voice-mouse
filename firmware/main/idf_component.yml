@@ -1,2 +1,4 @@
 dependencies:
   espressif/esp_board_manager: "0.5.15"
+  gen_bmgr_codes:
+    path: ../components/gen_bmgr_codes

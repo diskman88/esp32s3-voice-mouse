@@ -1,0 +1,6 @@
+interface:
+  display_name: "ESP32-S3 语音鼠标"
+  short_description: "复刻 ESP32-S3 语音鼠标与 Windows 接收端"
+  default_prompt: "使用 $esp32s3-voice-mouse-replication 为我的目标硬件复刻此项目。"
+policy:
+  allow_implicit_invocation: true
